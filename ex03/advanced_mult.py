@@ -1,0 +1,12 @@
+table=0
+
+while (table <= 10):
+	print (f"Table of {table}:",end=" " )
+	mult=0
+	
+	while (mult <= 10):
+		print (f"{mult*table}",end=" " )
+		mult+=1
+		
+	print()	
+	table+=1	

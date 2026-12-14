@@ -1,0 +1,7 @@
+number=int(input("Enter a number:"))
+
+counter=0
+
+while (counter < 10):
+	print(f"{counter} x {number} = {counter * number}")
+	counter+=1
