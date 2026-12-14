@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 number=int(input("enter a number less than 25: "))
 
 if (number <= 25):
